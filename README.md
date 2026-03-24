@@ -125,4 +125,4 @@ results/
 ## Enlace al historial de Galaxy Europe
 
 El análisis equivalente realizado en Galaxy Europe está disponible en:
-**[Añadir URL del historial público de Galaxy aquí]**
+https://usegalaxy.eu/u/belxee/h/ado
